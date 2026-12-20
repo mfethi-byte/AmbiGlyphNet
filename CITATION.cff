@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "AmbiGlyph-Net: an open-source, leakage-controlled training and evaluation toolkit for isolated Arabic handwritten character recognition"
+version: 1.1.5
+license: MIT
+repository-code: "https://github.com/mfethi-byte/AmbiGlyphNet"
+authors:
+  - family-names: Fethi
+    given-names: Mohamed Rida
+    affiliation: "L-IMIA, T-IDMS, FST, Moulay Ismail University, Meknes, Morocco"
+    email: m.fethi@edu.umi.ac.ma
+  - family-names: Farhaoui
+    given-names: Othmane
+    affiliation: "L-IMIA, T-IDMS, FST, Moulay Ismail University, Meknes, Morocco"
+    email: ot.farhaoui@edu.umi.ac.ma
+  - family-names: Farhaoui
+    given-names: Yousef
+  - family-names: Zeroual
+    given-names: Imad
+  - family-names: El Allaoui
+    given-names: Ahmad
+keywords: [Arabic handwriting recognition, reproducibility, evaluation, data leakage, open-source software]

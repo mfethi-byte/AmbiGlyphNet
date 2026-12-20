@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+build/
+dist/
+.ipynb_checkpoints/
+# experiment outputs and data are not part of the repository
+ambiglyph_net_results/
+ambiglyph_raw_data/
+*.weights.h5
+*.keras
+*.npz
